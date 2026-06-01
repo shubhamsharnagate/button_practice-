@@ -1,0 +1,62 @@
+.parent{
+        border: solid;
+        padding: 20px ;
+        margin: 30px auto;
+        width: 700px;
+    }.btn1{
+    background-color: #ff8c1a;
+    color: white;
+    padding: 5px 20px;
+    border: none;
+    border-radius: 50px;
+}
+.btn2{
+    background-color: #007bff;
+    color: white;
+    padding: 5px 20px;
+    border: none;
+    border-radius: 10px;
+}
+.btn3{
+    background-color: green;
+    color: white;
+    padding: 5px 20px;
+    border: none;
+}
+.btn4{
+    background-color: white;
+    color: red;
+    padding: 5px 20px;
+    border: 2px solid red;
+    border-radius: 50px;
+}
+
+    .btn5{
+    background-color: purple;
+    color: white;
+    padding: 5px 20px;
+    border: none;
+    shadow: 2px 2px 8px gray;
+    border-radius: 20px 0px 20px 0px;
+    }
+    .btn6{
+    background-color: black;
+    color: white;
+    padding: 5px 20px;
+    border: none;
+    border-radius: 20px 0px 0px 20px;
+}
+    .btn6:hover{
+    background-color: gray;
+}
+
+    .btn7{
+    background-color: teal;
+    color: white;
+    padding: 5px 20px;
+    border: none;
+    border-radius: 20px;
+}
+   .btn7:hover{
+    box-shadow: 0 0 10px teal;
+}
